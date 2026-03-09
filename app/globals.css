@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* ---------- Main Navigation (RootLayout) ---------- */
+.layout {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 15px 30px;
+  background-color: #1e293b;
+}
+
+.layout li {
+  color: white;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.layout li:hover {
+  color: #38bdf8;
+}
+
+/* ---------- Home Page ---------- */
+.pageprincipale {
+  padding: 40px;
+  text-align: center;
+}
+
+.pageprincipale h1 {
+  margin-bottom: 30px;
+  color: #0f172a;
+}
+
+/* ---------- Counter Component ---------- */
+.Counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.Counter button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.Counter button:hover {
+  background-color: #1d4ed8;
+}
+
+.Counter span {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* ---------- Users Page ---------- */
+.users {
+  padding: 40px;
+}
+
+.users h1 {
+  margin-bottom: 20px;
+}
+
+.users h3 {
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: white;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.users h3:hover {
+  background-color: #e0f2fe;
+}
+
+/* ---------- Profile Page ---------- */
+.id {
+  padding: 40px;
+}
+
+.id h1 {
+  margin-bottom: 15px;
+}
+
+.id h2 {
+  color: #2563eb;
+}
+
+.id h3 {
+  color: #475569;
+}
+
+/* ---------- Contact Layout ---------- */
+.layout h1 {
+  color: white;
+}
+
+.contact {
+  padding: 40px;
+}
+
+.contactDetails {
+  padding: 40px;
+  font-weight: bold;
+}
+
+/* ---------- Mahmoud Page ---------- */
+.Mahmoud {
+  padding: 40px;
+  text-align: center;
+}
+
+/* ---------- Loading ---------- */
+.loading {
+  padding: 40px;
+  text-align: center;
+  font-size: 22px;
+  color: #64748b;
+}
+
+
+.walid{
+    color: green;
+}
